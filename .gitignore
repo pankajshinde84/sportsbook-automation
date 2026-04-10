@@ -1,0 +1,42 @@
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+
+# Sensitive Files - DO NOT COMMIT
+.env
+config/.env
+*.env
+
+# Reports & Logs
+reports/
+logs/
+*.log
+*.html
+*.xml
+
+# Screenshots & Videos
+screenshots/
+videos/
+*.png
+*.jpg
+*.mp4
+
+# Pytest
+.pytest_cache/
+
+# Playwright
+test-results/
+
+# IDE
+.vscode/
+.idea/
+
+# OS Files
+.DS_Store
+Thumbs.db
